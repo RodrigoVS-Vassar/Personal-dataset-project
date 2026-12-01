@@ -11,4 +11,18 @@ Originally I wanted to extract past game playtime from Nintendo's "Yearly Review
 
 The main columns are for the individual month's data that I collected, but I eventually added a new row to collect the total amount of hours. This is it into a bar chart.
 
-![Histogram of description lengths of books in my library]([https://github.com/drdeford/MATH144_PDP/blob/main/desc_length.png](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/Total%20Switch%202%20Playtime.png))
+![Barchart of the total playtime hours]([https://github.com/drdeford/MATH144_PDP/blob/main/desc_length.png](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/Total%20Switch%202%20Playtime.png))
+
+Here are the Games broken up into individual graphs in order from highest to least current playtime. The graphs start from when I had first received them.
+
+![Fortnite](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/playtime_fortnite.png))
+![Persona 3 Reload](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/playtime_persona_3_reload.png))
+![Minecraft](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/playtime_minecraft.png))
+![Deltarune](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/playtime_deltarune.png))
+![Mario Kart World](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/playtime_mario_kart_world.png))
+![Animal Crossing](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/playtime_animal_crossing.png))
+![Zelda BOTW](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/playtime_zelda_botw.png))
+![Splatoon Raiders](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/playtime_splatoon_raiders.png))
+![Overwatch](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/playtime_overwatch.png))
+![Meccha Chameleon](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/playtime_meccha_chameleon.png))
+
