@@ -9,4 +9,6 @@ Originally I wanted to extract past game playtime from Nintendo's "Yearly Review
 
 ## Exploratory Analysis
 
-The main columns are for the individual month's data that I collected, but I eventually added a new row to collect the total amount of hours.
+The main columns are for the individual month's data that I collected, but I eventually added a new row to collect the total amount of hours. This is it into a bar chart.
+
+![Histogram of description lengths of books in my library]([https://github.com/drdeford/MATH144_PDP/blob/main/desc_length.png](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/Total%20Switch%202%20Playtime.png))
