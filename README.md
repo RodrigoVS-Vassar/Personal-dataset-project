@@ -28,4 +28,4 @@ Here are the Games broken up into individual graphs in order from highest to lea
 
 With this we can see rise and falls be revealed. The total playtime also doesn't fully explain consistency. Both Mario Kart World and Animal Crossing sit above Zelda and Splatoon, however as shown both Mario Kart and Animal crossing fell as Zelda and Splatoon have begun to rise as they were recently acquired pieces. This proves further as Zelda BOTW has jumped from 15.5 hours to 33 hours since this November that recently passed that was not included in this data.
 
-![Zelda Updated]()
+![Zelda Updated](https://github.com/RodrigoVS-Vassar/Personal-dataset-project/blob/main/Zelda%20update.jpeg)
